@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main, "rewrite/**"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Check no_std core
+        run: cargo check -p shelf-lighting-core --no-default-features
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Regression tests
+        run: cargo test --workspace
+      - name: Smoke-test host simulator
+        run: cargo run -p host-sim -- --frames 5

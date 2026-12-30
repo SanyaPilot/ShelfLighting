@@ -1,0 +1,13 @@
+[package]
+name = "shelf-lighting-esp32"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+shelf-lighting-core = { path = "../core" }
+# Install Xtensa toolchain first: `cargo install espup && espup install`
+# Then pin the current `esp-hal` release for ESP32, e.g.:
+# esp-hal = { version = "1", features = ["esp32"] }
+# esp-backtrace = { version = "0.15", features = ["esp32", "panic-handler", "println"] }
+# esp-println = { version = "0.13", features = ["esp32"] }
