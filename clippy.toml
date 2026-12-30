@@ -1,0 +1,5 @@
+# Strict Clippy thresholds for deterministic embedded firmware.
+cognitive-complexity-threshold = 18
+too-many-arguments-threshold = 5
+excessive-nesting-threshold = 4
+msrv = "1.75.0"

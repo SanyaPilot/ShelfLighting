@@ -1,0 +1,10 @@
+# Default ownership for ShelfLighting
+* @SanyaPilot
+
+# Core #![no_std] lighting engine, security policy, and license compliance
+/core/ @SanyaPilot @Ultra119
+/SECURITY.md @SanyaPilot @Ultra119
+/THIRD_PARTY_NOTICES.md @SanyaPilot @Ultra119
+/deny.toml @SanyaPilot @Ultra119
+/clippy.toml @SanyaPilot @Ultra119
+/.github/workflows/ @SanyaPilot @Ultra119
